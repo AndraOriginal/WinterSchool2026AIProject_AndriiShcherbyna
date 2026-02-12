@@ -1,0 +1,1 @@
+# WinterSchool2026AIProject_AndriiShcherbyna
