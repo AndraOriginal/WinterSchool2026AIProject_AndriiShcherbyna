@@ -1,6 +1,7 @@
 # AI Racing Game 🏎️🧠
 
 Проект 2D-гонок з інтегрованим штучним інтелектом, розроблений в рамках **Winter School 2026**. Гра використовує гібридну архітектуру: фізика автомобілів написана на **C++** (для швидкодії), а логіка гри та AI реалізовані на **Python** (Pygame + NEAT).
+<img width="975" height="571" alt="image" src="https://github.com/user-attachments/assets/c07b4e54-79cb-4bf0-8694-c1253f51489c" />
 
  
 
@@ -26,6 +27,7 @@
 Мережа має 2 вихідних нейрони:
 * **Steering (Кермо):** Визначає поворот ліворуч або праворуч.
 * **Throttle (Газ/Гальма):** Визначає прискорення або гальмування.
+<img width="975" height="654" alt="image" src="https://github.com/user-attachments/assets/7c538048-c809-4d2a-9620-f3ac062bd594" />
 
  
 
@@ -34,7 +36,8 @@
 * Розмір популяції.
 * Шанси мутації ваг та вузлів.
 * Функцію активації (Tanh/Sigmoid).
- 
+ <img width="975" height="506" alt="image" src="https://github.com/user-attachments/assets/e3592eef-e1f1-4f0d-9ea6-b79aeafcfafb" />
+
 
 Під час тренування (файл `train.py` або аналог) кращі геноми зберігаються у файл (наприклад, `best_racer.pkl`), який потім завантажується в основну гру.
 
